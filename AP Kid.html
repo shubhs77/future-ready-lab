@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Future-Proof Child | Life Skills Community</title>
+    <style>
+        :root {
+            --primary: #1a365d; /* Trustworthy Navy */
+            --secondary: #0077b5; /* LinkedIn Blue */
+            --accent: #f6ad55; /* Growth/Energy Orange */
+            --light: #f7fafc;
+            --dark: #2d3748;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)), 
+                        url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            color: white;
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; max-width: 800px; margin: 0 auto 2rem; }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary { background: var(--accent); color: var(--primary); }
+        .btn-secondary { background: var(--secondary); color: white; margin-left: 10px; }
+
+        .section { padding: 60px 5%; }
+        .section-title { text-align: center; margin-bottom: 40px; }
+
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--secondary);
+        }
+
+        .card h3 { color: var(--primary); margin-top: 0; }
+        .tag { font-size: 0.8rem; background: #e2e8f0; padding: 2px 8px; border-radius: 4px; color: #4a5568; }
+
+        /* LinkedIn Section */
+        .contributor-section {
+            background: #eef3f8; /* LinkedIn-ish light blue */
+            border-radius: 15px;
+            padding: 40px;
+        }
+
+        .contributor-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .eminence-box {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .cta-footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        footer { text-align: center; padding: 20px; font-size: 0.9rem; color: #718096; }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">FutureReady Lab</div>
+    <nav>
+        <a href="#curriculum" style="margin-right:20px; text-decoration:none; color:var(--dark);">The Curriculum</a>
+        <a href="#mentors" class="btn btn-secondary">Mentor Sign-Up</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Skills for the Life They'll Actually Lead</h1>
+    <p>Beyond math and science. We build the "Sovereign Child"—prepared for the wilderness, the digital future, and the inner journey.</p>
+    <div style="margin-top: 30px;">
+        <a href="#parents" class="btn btn-primary">Register Your Child</a>
+        <a href="#mentors" class="btn btn-secondary">Become a LinkedIn Mentor</a>
+    </div>
+</section>
+
+<section id="curriculum" class="section">
+    <h2 class="section-title">The "Real World" Syllabus</h2>
+    <div class="curriculum-grid">
+        
+        <div class="card">
+            <span class="tag">Cognitive Mastery</span>
+            <h3>1. Critical Thinking & Growth Mindset</h3>
+            <p>Moving from "I can't" to "I can't *yet*." Teaching children to view challenges as opportunities for brain growth (The Dweck Method) while analyzing information for truth.</p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Human Element</span>
+            <h3>2. Emotional & Social Mastery</h3>
+            <p>Developing high EQ to navigate complex social dynamics, resolve conflicts, and lead with empathy in a globalized world.</p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Spirituality</span>
+            <h3>3. Inner Development & Mindfulness</h3>
+            <p>Guided meditation, religious literacy, and building a spiritual anchor to stay grounded in an increasingly chaotic world.</p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Self-Sufficiency</span>
+            <h3>4. Wilderness & Survival Skills</h3>
+            <p>Apocalyptic-preparedness for tomorrow. Learning to build shelter, source food, first aid, and master basic "Old World" medicine.</p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Tech Safety</span>
+            <h3>5. Future & Cyber Awareness</h3>
+            <p>Protecting children from cyber-bullying and exploitation while teaching them to leverage AI as a tool for creation, not just consumption.</p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Financial Literacy</span>
+            <h3>6. Money & Ethics</h3>
+            <p>The philosophy of wealth. Moving beyond "saving" to understand compounding, investment ethics, and financial freedom.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="mentors" class="section">
+    <div class="contributor-section">
+        <div class="contributor-content">
+            <div class="eminence-box">
+                <h2>Build Your Personal Eminence</h2>
+                <p>Are you a professional at <strong>IBM, Infosys, or Kyndryl</strong>? Use your expertise to mentor the next generation. In return, we help you shine:</p>
+                <ul style="padding-left: 20px;">
+                    <li><strong>LinkedIn Shoutouts:</strong> We feature your session to our growing network of parents and educators.</li>
+                    <li><strong>YouTube Content:</strong> High-quality edits of your webinar for your own professional portfolio.</li>
+                    <li><strong>Social Impact:</strong> Tangible proof of your contribution to CSR and youth development.</li>
+                </ul>
+                <a href="#" class="btn btn-secondary">Apply to Speak</a>
+            </div>
+            <div style="flex: 1; text-align: center; min-width: 250px;">
+                <img src="https://via.placeholder.com/100" style="border-radius: 50%; border: 5px solid white; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                <p><em>"Sharing my tech experience with kids was the most rewarding personal branding move I've made."</em><br><strong>- Lead Engineer, Bangalore</strong></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="cta-footer">
+    <h2>Let's Build the Future, Together.</h2>
+    <p>Sign up for our weekend webinars. Free for kids. Empowering for life.</p>
+    <a href="#" class="btn btn-primary">Join the Community</a>
+</div>
+
+<footer>
+    <p>&copy; 2026 FutureReady Lab | Bengaluru, India</p>
+</footer>
+
+</body>
+</html>
